@@ -9,7 +9,7 @@ export default function About() {
       <img
         src="/yoga2.jpg"
         alt="Julia in sphinx pose outdoors on a wooden deck"
-        className="w-full h-[45vh] md:h-[55vh] object-cover object-[center_20%] mb-10 md:mb-16"
+        className="w-full h-[38vh] md:h-[46vh] object-cover object-[center_10%] mb-10 md:mb-16"
       />
 
       <h1 className="font-serif text-4xl md:text-5xl font-light text-[#1A1530] mb-8 md:mb-12">
@@ -19,8 +19,8 @@ export default function About() {
       <div className="space-y-7 text-[#1A1530]/75 leading-relaxed text-lg mb-20">
         <p>
           I received my RYT-200 at Lotusland Yoga in San Francisco in 2025
-          and subsequently completed a teaching apprenticeship with Jasmine Tarkeshi. I
-          currently teach at{" "}
+          and subsequently completed a teaching apprenticeship there with
+          Jasmine Tarkeshi. I currently teach at{" "}
           <a
             href="https://www.arise.yoga/sanfrancisco"
             target="_blank"
@@ -29,27 +29,16 @@ export default function About() {
           >
             Arise Yoga
           </a>{" "}
-          in Pacific Heights — a weekly Hatha class on Tuesdays at 3pm, a
-          monthly Foundations of Yoga workshop, and occasional vinyasa and
-          slow flow classes.
+          in Pacific Heights.
         </p>
         <p>
-          I came to yoga in 2018 out of curiosity, the way you stumble into
-          something without a plan and realize it&apos;s exactly where you wanted
-          to be. What kept me coming back to the mat was how inviting and
-          non-judgmental yoga felt in comparison to the activities I had
-          grown up around. Yoga presented an avenue for exploration as
-          opposed to achievement.
-        </p>
-        <p>
-          My classes draw on the wisdom of classical texts alongside a physical
-          practice built around breath and intention. I tend toward sequences
-          that build heat and then let it settle, leaving room for both
-          challenge and rest.
+          I came to yoga in 2018 and found myself drawn to the movement
+          practice and its spiritual nature unlike anything else I&apos;d
+          experienced before.
         </p>
         <p>
           My hope is that students leave with something useful, such as a felt
-          sense of ease in their own body or a question worth sitting with.
+          sense of balance in their own body or a question worth sitting with.
         </p>
       </div>
 
