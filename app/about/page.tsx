@@ -37,7 +37,7 @@ export default function About() {
           experienced before.
         </p>
         <p>
-          My hope is that students leave with something useful, such as a felt
+          My hope is that students leave class with something useful, such as a felt
           sense of balance in their own body or a question worth sitting with.
         </p>
       </div>

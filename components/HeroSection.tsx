@@ -21,7 +21,7 @@ export default function HeroSection() {
   return (
     <section
       ref={heroRef}
-      className="relative w-full h-[55vh] md:h-[68vh] overflow-hidden"
+      className="relative w-full h-[44vh] md:h-[55vh] overflow-hidden"
     >
       <img
         src="/IMG_4645 2.jpeg"
